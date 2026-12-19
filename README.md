@@ -41,25 +41,25 @@ The project uses Firebase for authentication and backend services.
 ## 📸 Application Screenshots
 
 ### Sign-in Page
-![Sign-in Page](DEMO1.png)
+![Sign-in Page](DEMO 1.png)
 
 ### Dashboard
-![Dashboard](DEMO2.png)
+![Dashboard](DEMO 2.png)
 
 ### Interactive Practice
-![Practice](DEMO4.png)
+![Practice](DEMO 4.png)
 
 ### Detailed Explanations
-![Explanations](DEMO3.png)
+![Explanations](DEMO 3.png)
 
 ### Previous Year Questions
-![PYQs](DEMO5.png)
+![PYQs](DEMO 5.png)
 
 ### Progress Analysis
-![Progress Analysis](DEMO6.png)
+![Progress Analysis](DEMO 6.png)
 
 ### Tests
-![Tests](DEMO7.png)
+![Tests](DEMO 7.png)
 
 ## 💡 Future Improvements
 
